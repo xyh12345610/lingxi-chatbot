@@ -1,0 +1,27 @@
+灵犀优选 AI聊天机器人 — 访问地址
+=====================================
+
+前端（EdgeOne Pages — 永久有效）：
+https://qmxpk-dpvnwadtft2i.edgeone.dev?eo_token=4ad6cccbb23db61c424fdd8444c0c3ed&eo_time=1782287601
+
+后端API（Cloud Studio — 需保持活跃）：
+http://405fa1ef2ae441cabaaf530c2ff162b7.codebuddy.cloudstudio.run
+
+EdgeOne Pages 控制台：
+https://console.cloud.tencent.com/edgeone/pages/project/pages-qnukanetmp1e/index
+
+最后更新：2026-06-24
+
+说明：
+- EdgeOne Pages 提供永久免费的前端托管，但中国境内访问需要 token 参数。
+- 如需长期免 token 访问，请在 EdgeOne Pages 控制台绑定自定义域名。
+- 后端部署在 Cloud Studio，长期不访问会休眠导致网站无法使用。
+- 后端休眠时需重新部署 Cloud Studio + 更新前端 API 地址 + 重新部署 EdgeOne Pages。
+
+功能：
+- 首页：轮播Banner + 商品网格展示
+- 分类：按类别浏览商品
+- 商品详情：价格、规格、加入购物车
+- 购物车：增删改查、实时计算总价
+- AI客服（灵犀）：智能对话、历史记录
+- 个人中心：用户信息
